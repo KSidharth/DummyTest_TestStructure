@@ -1,0 +1,13 @@
+
+# Test results and reports
+test-results/
+playwright-report/
+coverage/
+*.log
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
